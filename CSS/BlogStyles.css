@@ -1,0 +1,30 @@
+.blogDate, .blogTitle
+{
+    display: inline;
+}
+
+nav
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.gameVersion
+{
+    margin-top: 21.44px;
+    margin-bottom: 21.44px;
+}
+
+iframe
+{
+    height: 500px;
+    width: 75%;
+    border: 8px, ridge, crimson;
+    margin-bottom: 5%;
+}
+
+.blogDate
+{
+    margin-right: 25%;
+    margin-left: 50%;
+}

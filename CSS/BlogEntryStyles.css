@@ -1,0 +1,14 @@
+div
+{
+    margin-bottom: 10%;
+}
+
+.state, .date
+{
+    display: inline;
+}
+
+.state
+{
+    margin-right: 45%;
+}
