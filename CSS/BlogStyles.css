@@ -6,24 +6,80 @@
 nav
 {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
+    margin: 0% 15% 0% 15%;
+    background-color: #4a5d61 ;  
+    border: 10px solid black;
+    border-radius: 50px;
+}
+
+.navBook:hover
+{
+    filter: invert(100%);
+}
+
+.otherPages
+{
+    height: 350px;
+    width: auto;
+}
+
+.currentPage
+{
+    height: 350px;
+    width: auto;
 }
 
 .gameVersion
 {
-    margin-top: 21.44px;
-    margin-bottom: 21.44px;
+    display: flex;
+    margin: 1% 30% 2% 30%;
+    background-color: #4a4f61;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid black;
+    border-radius: 50px;
 }
 
 iframe
 {
-    height: 500px;
-    width: 75%;
-    border: 8px, ridge, crimson;
-    margin-bottom: 5%;
+    margin: 1% 15% 2% 15%;;
+    height: 800px;
+    width: 70%;
+    border: 8px, ridge, #e0a13a;
 }
 
 .blogDate
 {
     margin-top: 0%;
+}
+
+html
+{
+    cursor: url(../Images/quill.svg) 8 25, auto;
+}
+
+body
+{
+    background-image: url(/Images/library\ background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family: Quintessential;
+}
+
+h1
+{
+    font-size: 120px;
+    text-align: center;
+    font-family: MonteCarlo;
+}
+
+h2
+{
+    font-size: 70px;
+    text-align: center;
+    font-family: MonteCarlo;
 }

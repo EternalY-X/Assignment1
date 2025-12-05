@@ -1,5 +1,90 @@
 nav
 {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
+    margin: 0% 15% 0% 15%;
+    background-color: #4a5d61 ;  
+    border: 10px solid black;
+    border-radius: 50px;
+}
+
+.otherPages
+{
+    height: 350px;
+    width: auto;
+}
+
+.currentPage
+{
+    height: 350px;
+    width: auto;
+}
+
+html
+{
+    cursor: url(../Images/quill.svg) 8 25, auto;
+}
+
+.navBook:hover
+{
+    filter: invert(100%);
+}
+
+body
+{
+    background-image: url(/Images/library\ background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family: Quintessential;
+}
+
+table
+{
+    margin: 1% 20% 0% 20%;
+    background-color:#4a4f61;
+    font-size: 85px;
+    border-spacing: 50px;
+    width: 60%;
+
+}
+
+table, th, td {
+    border: 10px inset black;
+    border-radius: 50px;
+}
+
+td:nth-child(odd)
+{
+    width: 30%;
+}
+
+td:nth-child(even)
+{
+    width: 70%;
+    text-align: right;
+}
+
+td
+{
+    background-color: #5f6475;
+}
+
+.contact
+{
+    display: flex;
+    margin: 1% 25% 0% 25%;
+    background-color: #4a4f61;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid black;
+    border-radius: 50px;
+}
+
+h1
+{
+    font-size: 150px;
+    font-family: MonteCarlo;
 }

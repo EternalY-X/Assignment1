@@ -6,9 +6,40 @@ div
 .date
 {
     margin-top: 0%;
+    font-size: 60px;
 }
 
 .state
 {
     margin-bottom: 0%;
+    font-size: 70px;
+}
+
+html
+{
+    cursor: url(../Images/quill.svg) 8 25, auto;
+}
+
+body
+{
+    background-color:#61584a;
+    font-family: Quintessential;
+}
+
+* {
+  scrollbar-color: #81919c #272131;
+}
+
+.heading
+{
+    margin: 0;
+    background-color: #564c3d;
+    font-family: MonteCarlo;
+
+}
+
+.content
+{
+    font-size: 40px;
+    background-color: #564c3d;
 }
