@@ -3,12 +3,12 @@ div
     margin-bottom: 10%;
 }
 
-.state, .date
+.date
 {
-    display: inline;
+    margin-top: 0%;
 }
 
 .state
 {
-    margin-right: 45%;
+    margin-bottom: 0%;
 }
